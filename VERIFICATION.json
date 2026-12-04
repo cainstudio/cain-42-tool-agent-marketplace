@@ -1,0 +1,13 @@
+{
+ "service": "agent-marketplace",
+ "command": "python3 -m pytest -q",
+ "exit": 0,
+ "result": "============================== 17 passed in 1.98s ==============================",
+ "test_files": 1,
+ "seconds": 3.52,
+ "evidence_class": "MEASURED_LOCAL_NOT_INDEPENDENTLY_REPRODUCIBLE",
+ "limit": "Source is withheld, so this run cannot be reproduced by a third party; it is a recorded local test run, not an audit.",
+ "related_sealed_bundles": [
+  "real-memory-multi-agent-2026-11-29"
+ ]
+}
